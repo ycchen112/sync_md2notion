@@ -1,0 +1,25 @@
+# 复制为 config.local.yaml，再填写真实 Token 和页面地址。
+# 不要把包含真实 Token 的配置文件提交到 Git。
+
+notion:
+  token: "ntn_xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"
+  parent_page_id: "https://www.notion.so/xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"
+  # 已有页面可填写 page_id；填写后会覆盖该页面，不再创建子页面。
+  page_id: null
+  api_version: "2026-03-11"
+
+document:
+  # 相对路径以本配置文件所在目录为基准。
+  markdown: "../The_Transformers/The_Transformers.md"
+  # null 表示从 Markdown 首个一级标题提取。
+  title: null
+
+sync:
+  # null 表示在 Markdown 旁生成：文章.md.notion-sync.json
+  state_file: null
+  new_page: false
+  no_state: false
+  external_image_mode: "import"
+  allow_delete_child_content: false
+  dry_run: false
+  max_retries: 6

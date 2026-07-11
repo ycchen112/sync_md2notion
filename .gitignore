@@ -1,0 +1,8 @@
+.env
+config.local.yaml
+config.local.yml
+config.local.json
+*.notion-sync.json
+__pycache__/
+.venv/
+.env.example

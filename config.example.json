@@ -1,0 +1,21 @@
+{
+  "notion": {
+    "token": "ntn_xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
+    "parent_page_id": "https://www.notion.so/xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
+    "page_id": null,
+    "api_version": "2026-03-11"
+  },
+  "document": {
+    "markdown": "../The_Transformers/The_Transformers.md",
+    "title": null
+  },
+  "sync": {
+    "state_file": null,
+    "new_page": false,
+    "no_state": false,
+    "external_image_mode": "import",
+    "allow_delete_child_content": false,
+    "dry_run": false,
+    "max_retries": 6
+  }
+}
